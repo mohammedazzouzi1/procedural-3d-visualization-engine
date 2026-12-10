@@ -1,0 +1,58 @@
+{
+  "id": "freewheel",
+  "title": "Bicycle freewheel",
+  "voice": "mock",
+  "speed": 1,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "The ticking in a bicycle freewheel comes from a one-way clutch",
+      "pause_after": 0.07
+    },
+    {
+      "id": "q",
+      "text": "that lets the wheel spin with the pedals still.",
+      "pause_after": 0.22
+    },
+    {
+      "id": "pawls",
+      "text": "The chain turns a driver with hinged metal pawls,",
+      "pause_after": 0.07
+    },
+    {
+      "id": "ring",
+      "text": "and a ring of teeth surrounds the driver,",
+      "pause_after": 0.07
+    },
+    {
+      "id": "spring",
+      "text": "with the pawls pressed against the ring by springs.",
+      "pause_after": 0.22
+    },
+    {
+      "id": "coast",
+      "text": "As you coast, the moving teeth slide past and push the pawls inward,",
+      "pause_after": 0.07
+    },
+    {
+      "id": "tick",
+      "text": "and each pawl drops into a gap with a tick.",
+      "pause_after": 0.22
+    },
+    {
+      "id": "pedal",
+      "text": "When you start to pedal, the pawls catch the steep faces and now drive the ring,",
+      "pause_after": 0.07
+    },
+    {
+      "id": "engage",
+      "text": "with thirty-six equally spaced teeth giving ten degrees between teeth",
+      "pause_after": 0.07
+    },
+    {
+      "id": "overview",
+      "text": "around the full circle.",
+      "pause_after": 0.22
+    }
+  ]
+}

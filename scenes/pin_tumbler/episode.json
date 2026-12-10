@@ -1,0 +1,63 @@
+{
+  "id": "pin_tumbler",
+  "title": "Pin-tumbler lock",
+  "voice": "mock",
+  "speed": 1,
+  "lines": [
+    {
+      "id": "intro",
+      "text": "A pin-tumbler lock uses a rotating plug",
+      "pause_after": 0.07
+    },
+    {
+      "id": "answer",
+      "text": "with a keyway through its center.",
+      "pause_after": 0.22
+    },
+    {
+      "id": "pins",
+      "text": "Small springs press paired pins toward the plug,",
+      "pause_after": 0.07
+    },
+    {
+      "id": "split",
+      "text": "and each pair has a joint between its upper and lower pin.",
+      "pause_after": 0.22
+    },
+    {
+      "id": "shear",
+      "text": "A pin crossing the shear line can block rotation,",
+      "pause_after": 0.07
+    },
+    {
+      "id": "wrong",
+      "text": "so mismatched cuts leave the plug stuck.",
+      "pause_after": 0.5
+    },
+    {
+      "id": "lift",
+      "text": "The matching key lifts each pair by a different amount",
+      "pause_after": 0.07
+    },
+    {
+      "id": "align",
+      "text": "until all the joints meet the shear line,",
+      "pause_after": 0.07
+    },
+    {
+      "id": "turn",
+      "text": "and the plug spins",
+      "pause_after": 0.07
+    },
+    {
+      "id": "profile",
+      "text": "with the key holding the pins at those heights",
+      "pause_after": 0.07
+    },
+    {
+      "id": "return",
+      "text": "until it returns to its starting position.",
+      "pause_after": 0.22
+    }
+  ]
+}

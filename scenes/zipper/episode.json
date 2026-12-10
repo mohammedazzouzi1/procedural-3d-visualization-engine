@@ -1,0 +1,63 @@
+{
+  "id": "zipper",
+  "title": "Zipper",
+  "voice": "mock",
+  "speed": 1,
+  "lines": [
+    {
+      "id": "slider",
+      "text": "The slider brings two rows of teeth together,",
+      "pause_after": 0.07
+    },
+    {
+      "id": "teeth",
+      "text": "each with a raised nib and a recessed pocket,",
+      "pause_after": 0.07
+    },
+    {
+      "id": "stagger",
+      "text": "and the rows are staggered by half a tooth pitch.",
+      "pause_after": 0.22
+    },
+    {
+      "id": "channel",
+      "text": "At the wide end of the Y-shaped channel,",
+      "pause_after": 0.07
+    },
+    {
+      "id": "zip",
+      "text": "a pull on the tab guides the rows into one track.",
+      "pause_after": 0.22
+    },
+    {
+      "id": "nest",
+      "text": "Each nib drops into the next pocket and locks the rows together,",
+      "pause_after": 0.07
+    },
+    {
+      "id": "hold",
+      "text": "which holds the tapes against a sideways pull.",
+      "pause_after": 0.22
+    },
+    {
+      "id": "open",
+      "text": "When you slide it back, the central wedge pries the rows apart",
+      "pause_after": 0.07
+    },
+    {
+      "id": "release",
+      "text": "and guides them into separate tracks,",
+      "pause_after": 0.07
+    },
+    {
+      "id": "tapes",
+      "text": "leaving both tapes",
+      "pause_after": 0.07
+    },
+    {
+      "id": "overview",
+      "text": "free to move independently.",
+      "pause_after": 0.22
+    }
+  ]
+}
